@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #140525;
+}
+
+nav{
+    display:flex;
+    justify-content: space-between;  /* alinha os elementos um em cada canto da página*/ 
+    font-size: 1.5rem;
+    background-color:#140525;
+    color: #f5fbff;
+    padding: 30px;
+    align-items: center; /* alinha os elementos na vertical */
+    font-family: cursive;
+}
+.login{
+    color: #da8c47;
+}
+.sign{
+    padding: 10px;
+    background-color:#da8c47;
+    border-radius: 15px;
+    color: #140525;
+}
+.logo{
+    width: 35px;
+}
+ul{
+    display:flex; /* deixa os itens de coluna para linha */
+    list-style: none; /* tira as bolinhas da lista */
+    gap: 30px; /* espaço entre itens */
+    align-items: center;
+}
+.corpo{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    background-color: #140525;
+}
+.imagem{
+    padding: 40px;
+}
+.texto{
+    padding: 30px;
+}
+.texto h1{
+    font-size: 7rem;
+    color: #da8c47;
+    font-family: cursive;
+}
+.frase{
+    display: flex;
+    align-items: center;
+    font-size: 7rem;
+    font-family: cursive;
+}
+.world{
+    background-color:#ffffff;
+    border-radius: 15px;
+    font-family: cursive;
+    color: #140525 !important;
+    padding: 10px;
+}
+.texto p{
+    font-size: 2rem;
+    font-family: cursive;
+    color: #ffffff;
+}
+.imagem img{
+    width: 45vw;
+}
+.baixo_imagens{
+    display: flex;
+    gap: 100px;
+}
+.baixo{
+    padding-block-start: 100px;
+    color: #ffffff;
+    padding: 30px;
+    font-size: 25px;
+    font-family: cursive;
+    display: block;
+}
+
+.lojas{
+    display: flex;
+}
+
+.appStore{
+    display: flex;
+    background-color: #ffffff;
+    border-radius: 10px;
+    font-size: 18px;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    padding: 5px;
+}
+
+.playStore{
+    display: flex;
+    background-color: #ffffff;
+    border-radius: 10px;
+    font-size: 18px;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    padding: 5px;
+}
+
+.fotoApp{
+    border-radius: 10px 10px;
+}
+
+.fotoPlay{
+    border-radius: 10px 10px;
+}
